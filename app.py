@@ -5,9 +5,11 @@ from flask import Flask, request, jsonify
 from functools import wraps
 import base64
 from admin.admin_api import admin_bp
+from admin.config_api import config_bp
 
 app = Flask(__name__)
 app.register_blueprint(admin_bp)
+app.register_blueprint(config_bp)
 
 # Load configuration
 with open('config.json', 'r') as f:
