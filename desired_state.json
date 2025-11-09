@@ -1,0 +1,52 @@
+{
+  "workspaces": [
+    {
+      "id": "workspace-1",
+      "name": "Dev Team1 Workspace",
+      "environment": "dev",
+      "instance": "team1",
+      "folders": [
+        {
+          "name": "Reports",
+          "description": "Main reports folder"
+        },
+        {
+          "name": "Dashboards",
+          "description": "Dashboard collection"
+        }
+      ],
+      "security": {
+        "admins": ["admin@company.com"],
+        "members": ["user1@company.com", "user2@company.com"],
+        "viewers": ["viewer@company.com"]
+      },
+      "refresh_schedules": [
+        {
+          "dataset_id": "dataset-1",
+          "frequency": "daily",
+          "time": "06:00",
+          "timezone": "UTC"
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "name": "Sales Dashboard",
+      "workspace_id": "workspace-1",
+      "folder": "Reports",
+      "security": {
+        "viewers": ["sales@company.com"]
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "id": "dataset-1",
+      "name": "Sales Data",
+      "workspace_id": "workspace-1",
+      "refresh_enabled": true
+    }
+  ]
+}

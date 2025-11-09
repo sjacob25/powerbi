@@ -1,0 +1,44 @@
+{
+  "clusters": {
+    "dev": {
+      "team1": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "dev-team1-workspace-id"
+      },
+      "generic": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "dev-generic-workspace-id"
+      }
+    },
+    "qa": {
+      "team1": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "qa-team1-workspace-id"
+      },
+      "generic": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "qa-generic-workspace-id"
+      }
+    },
+    "prod": {
+      "team1": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "prod-team1-workspace-id"
+      },
+      "generic": {
+        "base_url": "https://api.powerbi.com/v1.0/myorg",
+        "workspace_id": "prod-generic-workspace-id"
+      }
+    }
+  },
+  "users": {
+    "user1": {
+      "environment": "dev",
+      "instance": "team1"
+    },
+    "user2": {
+      "environment": "prod",
+      "instance": "generic"
+    }
+  }
+}
